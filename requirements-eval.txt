@@ -1,0 +1,4 @@
+-r requirements.txt
+Pillow==13.0.0
+tifffile==2026.11.26
+scikit-learn==1.10.0

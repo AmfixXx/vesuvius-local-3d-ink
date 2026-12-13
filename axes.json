@@ -1,0 +1,184 @@
+{
+  "PHerc0125": {
+    "scan": "20250821151825",
+    "volume": "20250821151825-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      20840,
+      8387,
+      8387
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0125/PHerc0125_20250821151825_finder-v2-trimmed_umbilicus.json",
+    "sha256": "4691dcc2760b04556b85da5a3c57875b1bfd833e076a16c5f9ddf8cca57c0919",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0191": {
+    "scan": "20250821151635",
+    "volume": "20250821151635-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      18977,
+      8387,
+      8387
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0191/PHerc0191_20250821151635_finder-v2-trimmed_umbilicus.json",
+    "sha256": "2b1d13f0bf65847551f83d29d96fc83aa3369b1595176ae2f6c52920bd613251",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0211": {
+    "scan": "20250821151803",
+    "volume": "20250821151803-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      19416,
+      7948,
+      7948
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0211/PHerc0211_20250821151803_finder-v2-trimmed_umbilicus.json",
+    "sha256": "9320a47143656de4363016c4db5644d963910f2f10852fd804c10dc5ed87937e",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0257": {
+    "scan": "20250821151750",
+    "volume": "20250821151750-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      18872,
+      8388,
+      8388
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0257/PHerc0257_20250821151750_finder-v2-trimmed_umbilicus.json",
+    "sha256": "fa892613e13c998080b713015dbf8b4ef3c0cbda8cc6c31577b5baee1a9e7248",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0268": {
+    "scan": "20251110183117",
+    "volume": "20251110183117-8.640um-1.2m-116keV-masked.zarr",
+    "pitch_um": 8.64,
+    "shape_zyx": [
+      14833,
+      12145,
+      12145
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0268/PHerc0268_20251110183117_finder-v2-trimmed_umbilicus.json",
+    "sha256": "bd00d34a69f6340bd89b1b550819594c04cbf2d34567dfbf08bc6432ea872e0f",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0358": {
+    "scan": "20250821151737",
+    "volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      14744,
+      7783,
+      7783
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0358/PHerc0358_20250821151737_finder-v2-trimmed_umbilicus.json",
+    "sha256": "58b10dc5384ecdf9035c78fa9bea70aed401d747ee9c01b317bb26d85ac0347a",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0800": {
+    "scan": "20250521135224",
+    "volume": "20250521135224-8.640um-1.2m-116keV-masked.zarr",
+    "pitch_um": 8.64,
+    "shape_zyx": [
+      24298,
+      9867,
+      9867
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0800/PHerc0800_20250521135224_finder-v2-trimmed_umbilicus.json",
+    "sha256": "91d22fa45b6d528b6e28469df903e09a47c92f9d898bcc7305db8b5390eb5058",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0813": {
+    "scan": "20250821151723",
+    "volume": "20250821151723-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      16993,
+      7947,
+      7947
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0813/PHerc0813_20250821151723_finder-v2-trimmed_umbilicus.json",
+    "sha256": "e2617475805132375a6024651791ca361a0a6f9c35ae20f9e27dd4cf041cd9f4",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc0826": {
+    "scan": "20250821151701",
+    "volume": "20250821151701-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      16920,
+      8169,
+      8169
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0826/PHerc0826_20250821151701_finder-v2-trimmed_umbilicus.json",
+    "sha256": "84f8a2689f5c795bf21eb68fd4b97e02114e5c42dd95550f7ab5dce7cb575d58",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc1203": {
+    "scan": "20250820131727",
+    "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      18977,
+      6844,
+      6844
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc1203/PHerc1203_20250820131727_finder-v2_umbilicus.json",
+    "sha256": "271b80e5d64202e0da5eb0553703fd5880c2ac52adf1abe078a9b49532469907",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc1218": {
+    "scan": "20250521120456",
+    "volume": "20250521120456-8.640um-1.2m-116keV-masked.zarr",
+    "pitch_um": 8.64,
+    "shape_zyx": [
+      23247,
+      7593,
+      7593
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc1218/PHerc1218_20250521120456_finder-v2-trimmed_umbilicus.json",
+    "sha256": "cefa34247bd689ba05bd2fb443b1ef68e922602eec197df7d5b1e4c1ef4b8006",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc1447": {
+    "scan": "20250521151220",
+    "volume": "20250521151220-8.640um-1.2m-116keV-masked.zarr",
+    "pitch_um": 8.64,
+    "shape_zyx": [
+      24297,
+      8343,
+      8343
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc1447/PHerc1447_20250521151220_finder-v2-trimmed_umbilicus.json",
+    "sha256": "6874f0f21b2c6464a275cff08c49030e2e698ebdeec0c27768bf944dc1f7e192",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  },
+  "PHerc1545": {
+    "scan": "20250821151648",
+    "volume": "20250821151648-9.362um-1.2m-113keV-masked.zarr",
+    "pitch_um": 9.362,
+    "shape_zyx": [
+      20961,
+      7506,
+      7506
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc1545/PHerc1545_20250821151648_finder-v2-trimmed_umbilicus.json",
+    "sha256": "828441eef01678f6ffe589bafefab022f77ab782f1ae371bc347b0d982044d0b",
+    "license": "CC BY-NC 4.0",
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)"
+  }
+}
